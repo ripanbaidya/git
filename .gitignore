@@ -1,0 +1,24 @@
+# .gitingore file tells git about files or folders to exclude from being tracked 
+# There are several use cases using .gitingore files - 
+# 1. Reduce Clutter: By ignoring files that don’t contribute to your project, such as logs or build 
+#    artifacts, you keep your Git history clean.
+# 2. Sensitive Data: Helps prevent sensitive data, like API Key, passwords, secrets etc
+#    from being exposed.
+# 3. Performance: Ignoring large files can improve performance.
+
+
+# Ignore the .vscode and .idea folder
+.vscode/
+.idea
+
+# Ignore macOS specific files
+.DS_Store
+
+# Ignore all log files in any directory
+**/*.log
+
+# Ignore environment variables
+.env
+
+# If we explicity want to track a .env file we can use the ! operator
+!.env.example
